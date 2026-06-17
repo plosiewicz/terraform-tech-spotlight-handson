@@ -1,0 +1,12 @@
+# Terraform state — references real resources; never commit
+*.tfstate
+*.tfstate.*
+
+# Provider downloads / plugin cache (the .terraform.lock.hcl files ARE committed, on purpose)
+.terraform/
+
+# Crash log
+crash.log
+
+# macOS metadata
+.DS_Store
